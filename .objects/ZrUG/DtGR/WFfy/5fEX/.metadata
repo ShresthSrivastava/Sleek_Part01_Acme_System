@@ -1,0 +1,16 @@
+﻿{
+  "Name": "FileExplorerSave",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "5fEX2FUyBUCWkhi7TaSOHA",
+  "Reference": "kaJCXs9SmUizLTclD_NXAQ/5fEX2FUyBUCWkhi7TaSOHA",
+  "ParentRef": "kaJCXs9SmUizLTclD_NXAQ/WFfyWsCDKECDj6XPoKRdDg",
+  "Created": "2025-10-21T09:24:05.1139724Z",
+  "Updated": "2025-10-21T09:24:24.4196131Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

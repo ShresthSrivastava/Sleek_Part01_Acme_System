@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="1YOztchKc0-rBDgPso5QNg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/testdata/checks/176/Check-Request-For-12389001.pdf" CVScreenId="0c3aea0e-5cfe-4b70-800e-595beaec888d" CvElementArea="1260, 164, 20, 20" CvType="Icon" DesignTimeRectangle="1258, 162, 24, 24" ElementType="Icon" ElementVisibilityArgument="Interactive" Guid="743baaea-7c00-4ced-8358-dd10b8f08ff4" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAB8SURBVEhL7ZHBCQAhDASvsNRpRTZkBR4rBPKIl40gPs7HoETdUfOISN/JFYT8TFBrHXhrM64g5LyglDLA3Aps/QtK0FobowpszTtjob5IA1XAhgO6ByrJhINUkxGcCQdTAXtTfZm3BkIBw5JADzJgr5cBUj1Y4QpCNgukvyApNHEl5tCqAAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Check-Request-For-12389001.pdf' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="474217b7dac1559430661838af5d549c.png" xmlns="">0RsJFaN786kCyCq6Pv4Pn_Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

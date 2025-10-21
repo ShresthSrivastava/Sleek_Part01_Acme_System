@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Download Check Request",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "ar7X0-Sxak2pJ8ifs9qpIg",
+  "Reference": "kaJCXs9SmUizLTclD_NXAQ/ar7X0-Sxak2pJ8ifs9qpIg",
+  "ParentRef": "kaJCXs9SmUizLTclD_NXAQ/6alE5fXn1kKC77m_ib8p0g",
+  "Created": "2025-10-21T08:49:02.4053506Z",
+  "Updated": "2025-10-21T08:49:02.4053506Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

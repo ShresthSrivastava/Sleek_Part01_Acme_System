@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_p65Jrx5yUi6fn27U85Btw" Reference="kaJCXs9SmUizLTclD_NXAQ/wPjzusNo4Em3YkrYvHCdGg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items" CVScreenId="27d3e395-e23c-411a-8a45-30ac7843e90e" CvElementArea="795, 653, 27, 26" CvType="Icon" DesignTimeRectangle="797, 655, 22, 22" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='1' class='page-numbers' tag='A' /&gt;" Guid="33afa296-186b-40c8-83a8-7b2ee2d07f6b" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEVSURBVEhLzZVbCoMwEEW7WrfgJsRV1FW4C+kmRMQf8Udk2lNI0DjNw5bQCxeCmczB5EZvkkn/A9q2TZZlkWmaZBgG6fv+bcY8Y46akLygeZ5t45Cp9UkFresq4ziqDX1mDWs1nUAU7rco1azVYCfQlTdxTQ9XB1DKmYTsnpkFkRxtwdmtVEUpTafNHb1PowURU634aCCFFJEgehpZEHdCKzZuawCFlHUlZSSInkYWFEpae2/kwbhrokH0NLIgrVB1Aggb5QdFX9Jvty4UBusEkBqGuHi/nABS4x19YRNA6oVFWT5BRlk+qijbbwJReOXNWKNBkAoySjkz90xceUGI5BBT7sR+SxnzjLl9uj4pCPqVMoFEnlM2CYiNRU8BAAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2d3833cf0d0269a3949f336cda971fac.png" xmlns="">0qAh99l7yhEKxsAtc_K02RQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

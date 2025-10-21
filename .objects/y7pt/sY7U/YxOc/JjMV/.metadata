@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Type into - Password",
+  "Type": "Element",
+  "TaxonomyType": "Password",
+  "Id": "JjMVJIfRLEqhj5yybf39Iw",
+  "Reference": "kaJCXs9SmUizLTclD_NXAQ/JjMVJIfRLEqhj5yybf39Iw",
+  "ParentRef": "kaJCXs9SmUizLTclD_NXAQ/YxOcyrlEpkqpq-JxVZS-7Q",
+  "Created": "2025-10-21T08:12:21.5363808Z",
+  "Updated": "2025-10-21T08:12:21.5363808Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

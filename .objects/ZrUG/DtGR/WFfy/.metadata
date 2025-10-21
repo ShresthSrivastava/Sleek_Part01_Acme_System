@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Check-Request-For-12389001.pdf",
+  "Type": "Screen",
+  "Id": "WFfyWsCDKECDj6XPoKRdDg",
+  "Reference": "kaJCXs9SmUizLTclD_NXAQ/WFfyWsCDKECDj6XPoKRdDg",
+  "ParentRef": "kaJCXs9SmUizLTclD_NXAQ/DtGR7rSCoUe_v8nRGKoPig",
+  "Created": "2025-10-21T08:53:30.9585659Z",
+  "Updated": "2025-10-21T08:53:30.9585659Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

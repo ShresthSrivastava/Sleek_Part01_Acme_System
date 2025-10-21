@@ -1,0 +1,6 @@
+{
+  "Name": "Sleek_Part01_ACME_System",
+  "ProjectType": "Process",
+  "Description": "This RE Framework is configured for a Transactional process using a DataTable as the TransactionData and a DataRow as the TransactionItem to perform the certain process steps in ACME System",
+  "MainFile": "Main.xaml"
+}

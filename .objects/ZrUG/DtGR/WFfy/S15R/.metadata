@@ -1,0 +1,16 @@
+﻿{
+  "Name": "FileExplorerInput",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "S15Rw3MpOkWsaSbUMzDxDg",
+  "Reference": "kaJCXs9SmUizLTclD_NXAQ/S15Rw3MpOkWsaSbUMzDxDg",
+  "ParentRef": "kaJCXs9SmUizLTclD_NXAQ/WFfyWsCDKECDj6XPoKRdDg",
+  "Created": "2025-10-21T09:15:41.9788715Z",
+  "Updated": "2025-10-21T09:16:06.0415834Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

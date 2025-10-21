@@ -1,0 +1,16 @@
+﻿{
+  "Name": "WorkitemUpdatedChromeAlertOk",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "t3La0gAHk0qrXVPGU9mXTA",
+  "Reference": "kaJCXs9SmUizLTclD_NXAQ/t3La0gAHk0qrXVPGU9mXTA",
+  "ParentRef": "kaJCXs9SmUizLTclD_NXAQ/sVYMo_ibd0qRr1NQRmlUSg",
+  "Created": "2025-10-21T11:32:48.259469Z",
+  "Updated": "2025-10-21T11:33:05.5890305Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
